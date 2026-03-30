@@ -1,0 +1,18 @@
+{
+  "name": "pi-contextunmaxxing",
+  "version": "0.1.0",
+  "description": "Pi extension that auto-compacts context once it exceeds 200k tokens.",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dbachelder/pi-contextunmaxxing.git"
+  },
+  "files": ["extensions", "README.md", "LICENSE"],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}

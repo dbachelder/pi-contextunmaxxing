@@ -1,6 +1,6 @@
 # pi-contextunmaxxing
 
-A tiny [pi](https://github.com/badlogic/pi-mono) package that auto-compacts session context once it exceeds **200,000 tokens**.
+A tiny [pi](https://github.com/earendil-works/pi-mono) package that auto-compacts session context once it exceeds **200,000 tokens**.
 
 This package uses a fixed token threshold only:
 - no percentage math
